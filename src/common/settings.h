@@ -528,6 +528,8 @@ struct Values {
                                                   "gpu_unswizzle_chunk_size",
                                                   Category::RendererHacks,
                                                   Specialization::Default};
+    SwitchableSetting<bool> hack_fix_shadowarray{linkage, false, "hack_fix_shadowarray",
+                                                     Category::RendererHacks};
 
     SwitchableSetting<ExtendedDynamicState> dyna_state{linkage,
 #if defined (_WIN32)
