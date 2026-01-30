@@ -282,9 +282,9 @@ class SettingsFragmentPresenter(
             add(BooleanSetting.SKIP_CPU_INNER_INVALIDATION.key)
             add(BooleanSetting.FIX_BLOOM_EFFECTS.key)
             add(BooleanSetting.RENDERER_ASYNCHRONOUS_SHADERS.key)
-            add(IntSetting.GPU_UNZWIZZLE_MAXTEXTURE_SIZE.key)
-            add(IntSetting.GPU_UNZWIZZLE_STREAM_SIZE.key)
-            add(IntSetting.GPU_UNZWIZZLE_CHUNK_SIZE.key)
+            add(IntSetting.GPU_UNSWIZZLE_TEXTURE_SIZE.key)
+            add(IntSetting.GPU_UNSWIZZLE_STREAM_SIZE.key)
+            add(IntSetting.GPU_UNSWIZZLE_CHUNK_SIZE.key)
             add(BooleanSetting.HACK_FIX_SHADOWARRAY.key)
 
             add(HeaderSetting(R.string.extensions))
